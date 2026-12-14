@@ -1,16 +1,74 @@
-# React + Vite
+# Guled Ahmed — portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This folder is the portfolio site for Guled Ahmed, a junior developer (front-end / React) in London. The page has a hero, about, skills, projects, experience and education, contact, and a footer.
 
-Currently, two official plugins are available:
+The repository README (one level up) is the same guide for someone landing on GitHub. Commands below assume you are already inside `guled-react-app`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Once GitHub Pages is turned on, the site is published at:
 
-## React Compiler
+**https://guled2305-byte.github.io/React/**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the Oxlint configuration
+- React 19
+- Vite 8
+- CSS (no component library)
+- GitHub Actions, which builds this folder and deploys `dist`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Navigation uses in-page links, so there is no client-side router and GitHub Pages does not need a SPA fallback.
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+Vite prints a local URL.
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+A local build uses `/` as the Vite base, so preview works at the root of the preview server. On GitHub Actions the base is `/React/`, matching the URL above. Set `VITE_BASE_PATH` if you need a different path.
+
+## Edit projects
+
+[`src/data/projects.js`](src/data/projects.js) is the list the page renders.
+
+| Field | What it does |
+| --- | --- |
+| `title`, `summary`, `tags` | The card text |
+| `repoUrl` | GitHub repository or folder |
+| `demoUrl` | Optional live demo. `""` hides the link |
+| `image` | Optional screenshot. `""` hides it. A full `https://` URL, or a file in `public/` such as `"profile.jpg"` |
+| `imageAlt` | The image stays hidden until this describes the picture |
+
+## Edit links, email, CV, and a photo
+
+[`src/data/site.js`](src/data/site.js):
+
+- `githubUrl` and `linkedinUrl` — the contact links
+- `email` — `""` hides the email link
+- `cvUrl` — `""` hides the CV link. A URL, or a file in `public/` such as `"cv.pdf"`
+- `portraitSrc` — `""` shows the GA initials mark. A URL, or a file in `public/` such as `"portrait.jpg"`
+
+## Luul and Cerco
+
+[`src/data/experience.js`](src/data/experience.js). Both entries have an empty `role` and a comment where the job title goes. The page shows the organisation and dates until `role` is filled in. Screwfix is already Sales Assistant at Swiss Cottage.
+
+## Deploy
+
+The workflow is [`../.github/workflows/deploy-pages.yml`](../.github/workflows/deploy-pages.yml). A push to `main` builds this folder and deploys `dist`.
+
+Turn Pages on once:
+
+1. Repository **Settings → Pages**.
+2. **Build and deployment → Source: GitHub Actions**.
+3. Push to `main`, or re-run **Deploy to GitHub Pages**.
+
+Live URL after that: https://guled2305-byte.github.io/React/
+
+If the repository is renamed, change the `/React/` base in [`vite.config.js`](vite.config.js).
