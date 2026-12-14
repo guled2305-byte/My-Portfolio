@@ -26,7 +26,7 @@ export const skills = [
     name: "React",
     detail:
       "Components, state, props, forms, and fetch in the React exercises, and on this site.",
-    repoUrl: "https://github.com/guled2305-byte/React",
+    repoUrl: "https://github.com/guled2305-byte/my-portfolio",
   },
   {
     name: "Git / GitHub",
