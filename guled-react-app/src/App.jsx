@@ -1,49 +1,28 @@
-import Header from "./components/Header";
-import Welcome from "./components/Welcome";
-import Counter from "./components/Counter";
-import Product from "./components/Product";
-import NameList from "./components/NameList";
-import GreetingForm from "./components/GreetingForm";
-import Users from "./components/Users";
+import About from "./components/About";
+import Contact from "./components/Contact";
+import Experience from "./components/Experience";
+import Hero from "./components/Hero";
+import Projects from "./components/Projects";
+import SiteFooter from "./components/SiteFooter";
+import SiteHeader from "./components/SiteHeader";
+import Skills from "./components/Skills";
 
-import "./App.css";
-
-function App() {
+export default function App() {
   return (
     <>
-      <Header />
-
-      <main>
-        <Welcome />
-
-        <hr />
-
-        <Counter />
-
-        <hr />
-
-        <section>
-          <h2>Our Products</h2>
-
-          <Product name="Keyboard" price={25} />
-          <Product name="Mouse" price={15} />
-          <Product name="Headphones" price={40} />
-        </section>
-
-        <hr />
-
-        <NameList />
-
-        <hr />
-
-        <GreetingForm />
-
-        <hr />
-
-        <Users />
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
+      <SiteHeader />
+      <main id="main" tabIndex={-1}>
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Experience />
+        <Contact />
       </main>
+      <SiteFooter />
     </>
   );
 }
-
-export default App;
