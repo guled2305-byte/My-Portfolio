@@ -10,7 +10,7 @@ export const linkedinUrl =
   "https://www.linkedin.com/in/guled-ahmed-b4265b307/";
 
 // Leave this empty to hide the email link. Set it when you want an address public.
-export const email = "";
+export const email = "guleda055@gmail.com";
 
 // Leave this empty to hide the CV link.
 // Use a full https URL, or a file placed in public/ (for example "cv.pdf").
