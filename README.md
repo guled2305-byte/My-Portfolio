@@ -4,7 +4,7 @@ Portfolio site for Guled Ahmed, a junior developer (front-end / React) in London
 
 Once GitHub Pages is turned on, the site is published at:
 
-**https://guled2305-byte.github.io/React/**
+**https://guled2305-byte.github.io/my-portfolio/**
 
 The app lives in [`guled-react-app`](guled-react-app).
 
@@ -35,7 +35,7 @@ npm run build
 npm run preview
 ```
 
-A build on your machine uses `/` as the Vite base, so `npm run preview` serves the site at the root of the preview server. A build on GitHub Actions sets the base to `/React/`, which matches the project-site URL above. Override that with `VITE_BASE_PATH` if you ever need a different path.
+A build on your machine uses `/` as the Vite base, so `npm run preview` serves the site at the root of the preview server. A build on GitHub Actions sets `VITE_BASE_PATH` to `/${{ github.event.repository.name }}/`, so the asset paths follow the repository name. After the repository is renamed to `my-portfolio`, that base is `/my-portfolio/`.
 
 ## Edit projects
 
@@ -72,9 +72,9 @@ Pages still has to be switched on once, in the repository settings:
 2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 3. Push to `main`, or re-run the workflow.
 
-After that, the live URL is https://guled2305-byte.github.io/React/
+After that, the live URL is https://guled2305-byte.github.io/my-portfolio/
 
-The repository name is part of that URL. If the repository is renamed, change the `/React/` base in [`guled-react-app/vite.config.js`](guled-react-app/vite.config.js) to the new name.
+The workflow reads the repository name when it builds, so renaming the repository does not require a change in `vite.config.js`.
 
 ## What this replaced
 

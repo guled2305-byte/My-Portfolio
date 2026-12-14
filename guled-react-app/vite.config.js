@@ -1,13 +1,17 @@
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
-// Project site: https://guled2305-byte.github.io/React/
-// Local `npm run build` keeps base "/" so `npm run preview` works.
-// GitHub Actions sets GITHUB_ACTIONS, and the built asset paths use /React/.
-const onGitHubActions = process.env.GITHUB_ACTIONS === "true";
-const base = process.env.VITE_BASE_PATH || (onGitHubActions ? "/React/" : "/");
+// Local `npm run build` leaves VITE_BASE_PATH unset, so the base stays "/"
+// and `npm run preview` works. GitHub Actions sets VITE_BASE_PATH from the
+// repository name. After the rename that is /my-portfolio/.
+function pagesBase() {
+  const fromEnv = process.env.VITE_BASE_PATH?.trim();
+  if (!fromEnv || fromEnv === "/") return "/";
+  const withLeading = fromEnv.startsWith("/") ? fromEnv : `/${fromEnv}`;
+  return withLeading.endsWith("/") ? withLeading : `${withLeading}/`;
+}
 
 export default defineConfig({
   plugins: [react()],
-  base,
+  base: pagesBase(),
 });

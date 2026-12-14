@@ -15,7 +15,7 @@ export const projects = [
       "React and Vite exercises from the bootcamp: a counter with state, a product list passed in with props, a name list, a greeting form, and a users list loaded with fetch. This portfolio replaced that exercise app in the same repository. The link opens the exercise code.",
     tags: ["React", "JavaScript", "Vite"],
     repoUrl:
-      "https://github.com/guled2305-byte/React/tree/7e2589b2048d22fb365b9f60ebc64c7e91f6700e/guled-react-app",
+      "https://github.com/guled2305-byte/my-portfolio/tree/7e2589b2048d22fb365b9f60ebc64c7e91f6700e/guled-react-app",
     demoUrl: "",
     image: "",
     imageAlt: "",

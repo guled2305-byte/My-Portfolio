@@ -6,7 +6,7 @@ The repository README (one level up) is the same guide for someone landing on Gi
 
 Once GitHub Pages is turned on, the site is published at:
 
-**https://guled2305-byte.github.io/React/**
+**https://guled2305-byte.github.io/my-portfolio/**
 
 ## Tech stack
 
@@ -32,7 +32,7 @@ npm run build
 npm run preview
 ```
 
-A local build uses `/` as the Vite base, so preview works at the root of the preview server. On GitHub Actions the base is `/React/`, matching the URL above. Set `VITE_BASE_PATH` if you need a different path.
+A local build uses `/` as the Vite base, so preview works at the root of the preview server. On GitHub Actions the workflow sets `VITE_BASE_PATH` to `/${{ github.event.repository.name }}/`. After the repository is renamed to `my-portfolio`, that base is `/my-portfolio/`.
 
 ## Edit projects
 
@@ -69,6 +69,6 @@ Turn Pages on once:
 2. **Build and deployment → Source: GitHub Actions**.
 3. Push to `main`, or re-run **Deploy to GitHub Pages**.
 
-Live URL after that: https://guled2305-byte.github.io/React/
+Live URL after that: https://guled2305-byte.github.io/my-portfolio/
 
-If the repository is renamed, change the `/React/` base in [`vite.config.js`](vite.config.js).
+The workflow reads the repository name when it builds, so renaming the repository does not require a change in `vite.config.js`.
