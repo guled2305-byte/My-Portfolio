@@ -3,8 +3,7 @@ export const experience = [
     id: "luul",
     organisation: "Luul",
     location: "",
-    // Guled: write your job title at Luul here. An empty string stays off the page.
-    role: "",
+    role: "Junior Developer",
     when: "November 2026 to present",
   },
   {
@@ -18,8 +17,7 @@ export const experience = [
     id: "cerco",
     organisation: "Cerco",
     location: "",
-    // Guled: write your job title at Cerco here. An empty string stays off the page.
-    role: "",
+    role: "Support Engineer",
     when: "January 2026 to June 2026",
   },
 ];
