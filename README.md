@@ -58,9 +58,9 @@ Open [`guled-react-app/src/data/site.js`](guled-react-app/src/data/site.js).
 - `cvUrl` — leave `""` and no CV link is shown. Set a URL, or a file name in `public/` such as `"cv.pdf"`
 - `portraitSrc` — leave `""` and the hero shows a GA initials mark. Set a URL or a file in `public/` such as `"portrait.jpg"` when you have a photo you want to use
 
-## Fill in the Luul and Cerco roles
+## Edit experience
 
-Open [`guled-react-app/src/data/experience.js`](guled-react-app/src/data/experience.js). Luul and Cerco have an empty `role` and a comment on the line above it. The page lists the organisation and the dates while `role` is empty, and shows the title once you write it in. Screwfix is already set: Sales Assistant, Swiss Cottage.
+Open [`guled-react-app/src/data/experience.js`](guled-react-app/src/data/experience.js). The roles on the page are Junior Developer at Luul (November 2026 to present), Sales Assistant at Screwfix, Swiss Cottage (September 2026 to present), and Support Engineer at Cerco (January 2026 to June 2026). Change `role` if a title needs updating. An empty `role` hides the title and shows the organisation name instead.
 
 ## Deploy
 

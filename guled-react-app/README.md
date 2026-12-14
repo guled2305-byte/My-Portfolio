@@ -55,9 +55,9 @@ A local build uses `/` as the Vite base, so preview works at the root of the pre
 - `cvUrl` — `""` hides the CV link. A URL, or a file in `public/` such as `"cv.pdf"`
 - `portraitSrc` — `""` shows the GA initials mark. A URL, or a file in `public/` such as `"portrait.jpg"`
 
-## Luul and Cerco
+## Edit experience
 
-[`src/data/experience.js`](src/data/experience.js). Both entries have an empty `role` and a comment where the job title goes. The page shows the organisation and dates until `role` is filled in. Screwfix is already Sales Assistant at Swiss Cottage.
+[`src/data/experience.js`](src/data/experience.js). The roles on the page are Junior Developer at Luul (November 2026 to present), Sales Assistant at Screwfix, Swiss Cottage (September 2026 to present), and Support Engineer at Cerco (January 2026 to June 2026). Change `role` if a title needs updating. An empty `role` hides the title and shows the organisation name instead.
 
 ## Deploy
 
